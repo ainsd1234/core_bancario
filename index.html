@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Cuentas</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Gestión de Cuenta</h1>
+    </header>
+    
+    <div class="balance-card">
+      <h2>Saldo Actual</h2>
+      <p id="saldo">0</p>
+    </div>
+
+    <div class="actions-card">
+      <input type="number" id="monto" placeholder="Ingrese monto" min="0" step="0.01">
+      <div class="buttons">
+        <button onclick="depositar()" class="btn deposit">Depositar</button>
+        <button onclick="retirar()" class="btn withdraw">Retirar</button>
+      </div>
+    </div>
+
+    <div class="notification" id="notificacion"></div>
+
+    <div class="history-card">
+      <h2>Historial de Transacciones</h2>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Fecha</th>
+              <th>Hora</th>
+              <th>Tipo</th>
+              <th>Módulo</th>
+              <th>Monto</th>
+            </tr>
+          </thead>
+          <tbody id="historial"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
